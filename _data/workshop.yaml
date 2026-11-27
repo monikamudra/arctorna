@@ -57,7 +57,7 @@ events:
       Tíz perces napi rutin az izmok tónusban tartására, különleges hibrid gyakorlatokkal.
     address: 1027 Budapest, Csalogány u. 55.
     price: 15000
-    full: false
+    full: true
 
   - date: 2026-12-5-T10:00
     start: "10:00"
